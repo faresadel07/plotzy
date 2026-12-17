@@ -9,7 +9,6 @@ server.log
 .vscode
 .idea
 .DS_Store
-attached_assets
 *.zip
 
 # Piper voice models — downloaded fresh in the runtime stage.

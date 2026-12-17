@@ -10,7 +10,7 @@ import { fileURLToPath } from "url";
 import { dirname, join } from "path";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const sql = readFileSync(join(__dirname, "../../../publisher-tracker-migration.sql"), "utf8");
+const sql = readFileSync(join(__dirname, "../../../migrations/publisher-tracker-migration.sql"), "utf8");
 
 if (!process.env.DATABASE_URL) {
   console.error("DATABASE_URL not set");

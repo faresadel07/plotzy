@@ -7,7 +7,7 @@ import { fileURLToPath } from "url";
 import { dirname, join } from "path";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const sql = readFileSync(join(__dirname, "../../../audiolibrary-migration.sql"), "utf8");
+const sql = readFileSync(join(__dirname, "../../../migrations/audiolibrary-migration.sql"), "utf8");
 
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
 const client = new Client({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false } });

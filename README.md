@@ -180,16 +180,6 @@ ship are all directly inspectable.
 - Per-chapter download for any format
 - Server-side rendering via Puppeteer + Chromium
 
-### Tutorial page
-
-- Featured video at the top
-- Photo guides grid (currently 8 guides)
-- Each guide: video, bilingual title, description, "What you can do" feature bullets
-- Category filter (only populated categories shown)
-- Modal with vertical scroll, side-by-side video and features on desktop
-- Silent autoplay video walkthroughs
-- All content bundled in source code
-
 ### Account and settings
 
 - Profile editor (display name, bio, avatar, social links)
@@ -530,7 +520,7 @@ item listed here is a concrete piece of the codebase, not a buzzword.
                     ┌────────────────────────────────┐
                     │      Vercel (Edge CDN)         │
                     │  React + Vite + Tailwind PWA   │
-                    │  Static assets, tutorial mp4s  │
+                    │  Static assets, fonts, covers  │
                     └────────────────┬───────────────┘
                                      │ /api/*, /auth/*  proxy
                                      ▼
@@ -582,11 +572,10 @@ plotzy/
 │   │   │   ├── pages/           # 43 pages
 │   │   │   ├── components/      # 150+ reusable components
 │   │   │   ├── contexts/        # auth, language, theme
-│   │   │   ├── data/            # tutorial guides (bundled in code)
+│   │   │   ├── data/            # FAQ content (bundled in code)
 │   │   │   ├── lib/             # i18n, schema helpers, utils
 │   │   │   └── hooks/           # useBooks, useAuth, useToast, etc.
 │   │   ├── public/
-│   │   │   ├── tutorials/       # 8 silent walkthrough mp4s
 │   │   │   └── ...              # icons, fonts, manifest, sitemap
 │   │   └── vite.config.ts       # PWA + Workbox config
 │   │
@@ -720,8 +709,6 @@ Full deployment notes (Vercel + Railway + Supabase) are in
 - [`CASE_STUDY.md`](./CASE_STUDY.md) for the deeper engineering story:
   challenges, decisions, and the things that broke.
 - [`DEPLOYMENT.md`](./DEPLOYMENT.md) for the production setup.
-- [`artifacts/plotzy/src/data/tutorial-guides.ts`](./artifacts/plotzy/src/data/tutorial-guides.ts)
-  for a bilingual walkthrough of every section.
 - [`lib/db/src/schema/index.ts`](./lib/db/src/schema/index.ts) for the
   full database schema in one file.
 

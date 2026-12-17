@@ -1,6 +1,6 @@
 // The Video Vault: a curated watch-hall of craft videos that did not
 // fit inside a single lesson. Every ID here was oEmbed-verified against
-// YouTube (see course-video-catalog.md at the repo root) — do not add
+// YouTube (see docs/course/course-video-catalog.md) — do not add
 // unverified IDs. Rendered on /learn/resources with the same
 // click-to-load facade the lessons use.
 
