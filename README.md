@@ -21,7 +21,7 @@ paywall, no team, no shortcut.
 
 Plotzy is a full writing platform for serious writers, designed
 bilingually in Arabic and English from the first commit. It started as
-the graduation project at the Hashemite University in Jordan and grew
+an independent project and grew
 into a production system covering everything a writer needs to take a
 book from idea to publication. One developer wrote every line of the
 schema, the backend, the frontend, the deployment scripts, the AI
@@ -716,8 +716,8 @@ Full deployment notes (Vercel + Railway + Supabase) are in
 
 ## About the builder
 
-**Fares Hamdan.** Final year Business Information Technology student
-at the Hashemite University, Jordan. Built Plotzy alone as the graduation project, from
+**Faris Hamdan.** Final year Business Information Technology student
+at the Hashemite University, Jordan. Built Plotzy alone as an independent project, from
 the database schema up to the production deployment, the AI prompts,
 the course content, and the documentation you are reading.
 

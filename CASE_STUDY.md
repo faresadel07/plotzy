@@ -25,8 +25,8 @@ for every writer, with the same level of polish in Arabic as in English.
 
 ## The constraints
 
-I built this alone, as the final year graduation project at the
-Hashemite University in Jordan, while taking a full course load. The
+I built this alone, as an independent project, while studying
+full time at the Hashemite University in Jordan. The
 constraints shaped every technical decision:
 
 - **One developer.** No room for architecture astronautics. Everything
